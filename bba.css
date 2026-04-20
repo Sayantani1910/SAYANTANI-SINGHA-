@@ -1,0 +1,36 @@
+/* Dropdown container */
+        .dropdown {
+           display: inline-block;
+           position: relative;
+        }
+      /* Button */
+        .dropbtn {
+           background-color: white;
+           border: none;
+           font-size: 16px;
+           cursor: pointer;
+        }
+		/* Dropdown content */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: lightgray;
+            min-width: 120px;
+        }
+
+/* Links inside dropdown */
+       .dropdown-content a {
+           display: block;
+           padding: 8px;
+           text-decoration: none;
+           color: black;
+        }
+		/* Hover effect */
+       .dropdown-content a:hover {
+         background-color: #ddd;
+       }
+
+   /* Show dropdown */
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
